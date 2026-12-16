@@ -124,3 +124,9 @@
 **Bug:** Leftover code from the example (todos = []).
 
 **Next:** Reorganize the script into functions (add_payment, show_balances, show_totals).
+
+## 2026-12-16
+**Did:** Refactored the ledger into functions (show_menu, load_payments, save_payments, add_payment, show_balances, show_totals). Wrote a README and made the repo public.
+**Learned:** Variables inside a function only exist inside it (scope), so use return to hand data back. A list passed into a function is the same list, so changes inside affect the original. A function only needs the data it works with as parameters. Docstrings describe what a function does.
+**Bug:** Forgot return in load_payments (gave back None). Put the totals code in a function named show_balances. Names should match what the code does.
+**Next:** Start the Django tutorial.
