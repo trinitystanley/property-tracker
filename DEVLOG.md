@@ -1,3 +1,4 @@
+**End of every session:** write DEVLOG entry → Cmd + K (commit) → Cmd + Shift + K (push)
 # Property Tracker – Dev Log
 
 ## 2026-12-09
@@ -115,3 +116,11 @@
 **Next:** 
 -Main menu loop (add payment / show balances / show totals / quit).
 
+## 2026-12-14
+**Did:** Turned the ledger into a menu app (add payment / show balances / show totals / quit). Set up Git + GitHub and pushed the project.
+
+**Learned:** A while True loop can run a whole program. break only exits the nearest loop. Menu choices can be compared as strings, so bad input can't crash them. .gitignore keeps junk files off GitHub.
+
+**Bug:** Leftover code from the example (todos = []).
+
+**Next:** Reorganize the script into functions (add_payment, show_balances, show_totals).
