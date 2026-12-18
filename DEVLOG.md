@@ -127,6 +127,20 @@
 
 ## 2026-12-16
 **Did:** Refactored the ledger into functions (show_menu, load_payments, save_payments, add_payment, show_balances, show_totals). Wrote a README and made the repo public.
+
 **Learned:** Variables inside a function only exist inside it (scope), so use return to hand data back. A list passed into a function is the same list, so changes inside affect the original. A function only needs the data it works with as parameters. Docstrings describe what a function does.
+
 **Bug:** Forgot return in load_payments (gave back None). Put the totals code in a function named show_balances. Names should match what the code does.
+
 **Next:** Start the Django tutorial.
+
+## 2026-12-18
+**Did:** Django tutorial part 1 (project, app, first view, URLs) and the first half of part 2 (database setup, models, migrations). Drafted Tenant and Payment models for the property tracker.
+
+**Learned:** Project = whole site, app = one feature area. A view is a function that returns a page; urls.py maps addresses to views, and the project's urls include the app's urls. Model = table, field = column, ForeignKey = link between tables. makemigrations writes the change instructions; migrate applies them to the database. Rerun both whenever models.py changes.
+
+**Bug:** Typo `names=` instead of `name=` in path(). Read errors from the bottom: last line = what, last line in my own file = where. Ran manage.py without `python` and tried to `cd` into a file.
+
+**Design notes for my app:** Use DecimalField for money (cents, no float rounding). Use DateField for payment dates. Don't default amounts to 0. Use on_delete=PROTECT on payments so financial records can't be deleted by accident.
+
+**Next:** Part 2 continued: playing with the API (shell) and the admin panel.
